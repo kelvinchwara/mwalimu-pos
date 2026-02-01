@@ -1,0 +1,12 @@
+matplotlib
+pandas
+numpy
+pillow
+qrcode
+python-barcode
+reportlab
+cryptography
+pyinstaller
+customtkinter>=5.2.0
+darkdetect
+keyboard
